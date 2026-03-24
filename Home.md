@@ -1,1 +1,7 @@
-Get started on OKRs: next week
+To Do
+- ITEM 1 DRAFT
+- OKRS
+- ITEM 2 OUTLINE
+- ITEM 3 OUTLINE
+- YOUTUBE VIDEO
+- REFERENCES
