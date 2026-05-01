@@ -94,20 +94,44 @@ Advertisers:
 Financial risk is mid since they may pull spending if the platform is tied to harmful content. Privacy risk is none as they are not part of the data flow. Conflicting interest risk is high since their push for strict removal can clash with creator rights. Violation of rights risk is none directly.
 
 Ethical Safeguards:
+
 To deal with the risks we talked about in Section 3, we have three safeguards in mind. The first one is about protecting user data from being handed over to law enforcement without permission. Taking the lesson from Carpenter v. United States [3], we would require a proper warrant before sharing any detection records, and we would delete image data right after scanning so there is not much to hand over in the first place. The second safeguard is making sure a real person is always involved before any content gets removed. No account should ever be penalized just because our system flagged it. A human moderator should review it first, and the user should always be told why and given a chance to appeal. The third safeguard is regularly checking whether our tool works equally well for everyone. If we notice it is making more mistakes for certain groups of people, we would go back and improve the model to fix that. All three of these safeguards are things we could measure over time to make sure they are actually working.
 
 OKR: Credibility - Musa
 
 Objective and Key Result:
+
 One of the main objectives of AuthenticVision is to gain the trust and credibility of the user and spread awareness about deepfake content through AuthenticVision’s detection and labeling system. 
 Our key result is to ensure that by the end of year 1, get a user trust score of 7/10 which means at least 70% of the users are able to distinguish between deepfake and original content and can understand the company’s authenticity label.
 Key stakeholders are social media users, social media companies, journalists, and the government. Social media users vary in age, media awareness and education and they want credible information to avoid being misled by deepfake content [2]. Social media companies, similarly, want to maintain user engagement by improving credibility while complying with regulations and laws. Journalists also rely on trustworthy information and protection of their professional work. Governments focus on public safety and reducing misinformation. The objective of gaining trust and credibility may assist them by making correct decisions and improving transparency in content. It would also improve social media platforms’ overall reputation and assist governments in detecting and limiting misinformation. However, conflict could also arise because warning labels could harm journalists’ reputations if mislabeled. Additionally, the strong labels might reduce user interaction which may impact social media companies financially.
 
 Metric(s) with Experimentation: 
+
 AuthenticVision will use two primary metrics to measure user trust and awareness: Test Score Survey and Deepfake Recognition test.
 The first metric is a user trust score survey measured from 1 to 10.  A randomized sample of 1000 users will be chosen for the survey and will be provided with a short in-app survey. The questions will be related to AuthenticVision’s authenticity label. After viewing the content, users will be asked questions like: ‘Do the labels increase your ability to identify manipulated content?’ and ‘how much do you trust the authenticity labels on a scale of 1-10?’. The outcome of these surveys will be considered successful if the average score reaches at least 7 out of 10.
 The second metric will measure whether users can distinguish between deepfake and authentic media with assistance of AuthenticVision’s labeling mechanism. In the experiment, two groups of 500 people each of diverse ethnicities, ages and education levels will be provided with 6 short clips both real and deepfake. Group A will view media clips that include the authenticity label whereas Group B will view the same clips without the label. Participants will then be asked to identify if each clip is authentic or manipulated. If the users from Group A are able to perform at least 30% better than the other group, and if at least 70% can identify 5/6 clips, the objective will be considered a success.
 
 Ethical Impact(s)/Issue(s):
+
 Although user trust and awareness are the primary goals of AuthenticVision, it may create ethical risks as well. One major issue is automation bias, where users might rely too much on the authenticity label and stop evaluating the content themselves at all. This way false negatives may spread more easily and users would assume that the label is always 100% accurate. Similarly, another ethical issue is the risk of false positives where creative or real journalistic content is labeled as deepfake. This could deeply harm reputations, affect the audience, and impact income.
 A real-world example of deepfake misuse happened in 2024 when deepfake robocalls impersonating President Joe Biden discouraged voters to participate which affected elections in New Hampshire [1]. The incident shows how manipulated media can mislead the public, requiring the need for detection mechanisms like AuthenticVision [1]. However, if users rely too heavily on the label, incorrect labeling of content like political speech could harm reputation and raise issues on fairness.
+
+| Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights |
+| --- | --- | --- | --- | --- |
+| Users | Low | Mid | Mid | Low |
+| Social Media Companies | High | Low | High | Low |
+| Journalists | High | Low | Mid | High |
+| Government | Low | Low | High | Low |
+| AuthenticVision | High | High | High | Mid |
+
+Social media users:
+Users will have low financial risk as they are not financially responsible for the detection system. However, there is a medium privacy risk as users will be tracked for improvement of the system. Similarly, there is a medium conflicting risk as users will benefit from increased trust but they might rely too much on the labeling mechanism and reduce critical thinking. The risk of violation of rights is low as incorrectly labeled content won’t influence the rights of the viewers.
+Social Media Companies: 
+Companies face high financial risk as incorrect labeling could decrease user engagement in the app. Their conflicting interest risk is also high as they will have to safely balance profit goals with ethical responsibilities. Privacy risk is low for companies in this specific OKR as they already deal with a large amount of data. The violation of rights risk is also low as the system does not remove content or censor it, it just labels it.
+Journalists:
+Journalists face high financial risk because their income and audience reach depends on the credibility of their content and incorrect labelling could cause damage to both of the factors. The privacy risk is low as journalists publish public information not personal information or content. The conflicting risk is medium because journalists want fairness while the detection system prioritizes rapid detection. The violation of rights risk is also high in this regard as mislabeling could harm professional reputation and violate their rights.
+Government:
+The government faces low financial risk as it does not have any concern with any financial matter of the company. The privacy risk is also low as the company does not access government databases or confidential information. The conflicting risk, however, is high as governments want to reduce misinformation while also maintaining freedom of expression. The violation of rights risk is low as governments don’t have individual rights the same way citizens do and the system does not restrict governmental authority in any way.
+AuthenticVision:
+AuthenticVision faces high financial risk because system failures and reputational damage could lead to loss of revenue and stocks of the company. Similarly, the privacy risk is also high as the company is solely responsible for managing and protecting the collected data of users. The conflicting risk is high because the company must keep a balance between profit goals and ethical responsibilities. The violation of rights risk is medium if the system does incorrect labeling or damages reputations.
+
