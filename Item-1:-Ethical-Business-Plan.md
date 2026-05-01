@@ -84,12 +84,16 @@ There are three main ethical issues that could come up with Authentic Vision's O
 
 Targeted Individuals: 
 Financial risk is low since victims are not directly using our system. Privacy risk is high because their images are processed through our servers. Conflicting interest risk is low since their goals align with ours. Violation of rights risk is high because missing abusive content directly harms their dignity and legal rights. 
+
 Content Creators: 
 Financial risk is mid since a wrong flag could get content removed and hurt income. Privacy risk is high because images are scanned by a third party without meaningful consent, similar to how data can be collected passively just by using a platform. Conflicting interest risk is mid since creators not wanting to be wrongly accused can clash with aggressive platform enforcement. Violation of rights risk is mid as false flags can restrict free expression. 
+
 Social Media Companies: 
 Financial risk is high since too many false flags drive away users and advertisers, while missed fakes lead to fines and bad press. Privacy risk is mid since using our service means sharing user content with a third party. Conflicting interest risk is high as platforms must balance safety, user happiness, and cost. Violation of rights risk is mid if over-enforcement silences legitimate content. 
+
 AuthenticVision: 
 Financial risk is high since missing the OKR target could cost us clients. Privacy risk is low internally but we carry significant responsibility over the data we handle. Conflicting interest risk is high since we have a business incentive to make our numbers look good, which could lead to hiding error rates. Violation of rights risk is low directly, but we are responsible if our tool enables harm. 
+
 Advertisers: 
 Financial risk is mid since they may pull spending if the platform is tied to harmful content. Privacy risk is none as they are not part of the data flow. Conflicting interest risk is high since their push for strict removal can clash with creator rights. Violation of rights risk is none directly.
 
@@ -126,12 +130,23 @@ A real-world example of deepfake misuse happened in 2024 when deepfake robocalls
 
 Social media users:
 Users will have low financial risk as they are not financially responsible for the detection system. However, there is a medium privacy risk as users will be tracked for improvement of the system. Similarly, there is a medium conflicting risk as users will benefit from increased trust but they might rely too much on the labeling mechanism and reduce critical thinking. The risk of violation of rights is low as incorrectly labeled content won’t influence the rights of the viewers.
+
 Social Media Companies: 
 Companies face high financial risk as incorrect labeling could decrease user engagement in the app. Their conflicting interest risk is also high as they will have to safely balance profit goals with ethical responsibilities. Privacy risk is low for companies in this specific OKR as they already deal with a large amount of data. The violation of rights risk is also low as the system does not remove content or censor it, it just labels it.
+
 Journalists:
 Journalists face high financial risk because their income and audience reach depends on the credibility of their content and incorrect labelling could cause damage to both of the factors. The privacy risk is low as journalists publish public information not personal information or content. The conflicting risk is medium because journalists want fairness while the detection system prioritizes rapid detection. The violation of rights risk is also high in this regard as mislabeling could harm professional reputation and violate their rights.
+
 Government:
 The government faces low financial risk as it does not have any concern with any financial matter of the company. The privacy risk is also low as the company does not access government databases or confidential information. The conflicting risk, however, is high as governments want to reduce misinformation while also maintaining freedom of expression. The violation of rights risk is low as governments don’t have individual rights the same way citizens do and the system does not restrict governmental authority in any way.
+
 AuthenticVision:
 AuthenticVision faces high financial risk because system failures and reputational damage could lead to loss of revenue and stocks of the company. Similarly, the privacy risk is also high as the company is solely responsible for managing and protecting the collected data of users. The conflicting risk is high because the company must keep a balance between profit goals and ethical responsibilities. The violation of rights risk is medium if the system does incorrect labeling or damages reputations.
 
+Ethical Safeguards:
+
+Transparent Labeling System:
+The company’s label will provide a confidence score and a brief reasoning of why the content was flagged. A disclaimer will also be shown which would warn users that the label’s accuracy is not 100%. By doing this, the users won’t rely solely on the label. This initiative would avoid stakeholders like journalists from being misjudged. Such an interface will be created through the collaboration of UX designers, ethicists, and accessibility specialists. The company will be using surveys (as described in section 2) to evaluate the efficacy of this feature.
+
+Human Review and Appeal Procedure:
+AuthenticVision will create an appeal system for content creators and journalists to reduce reputational harm and false labelling. If the creators think their content is mislabeled, they can always request an administrative human review. Legal experts, AI inspectors, and safety teams will design this process to ensure fairness. These appeals will be reviewed within 48 hours and will include a detailed explanation of the decision. To measure effectiveness of this safeguard, surveys will be taken from content creators and response time and reversal rates will be monitored. This safeguard will help maintain accountability according to principles found in ACM code of ethics [3].
