@@ -1,5 +1,7 @@
-To Do
-- ITEM 2 OUTLINE
-- ITEM 3 OUTLINE
-- YOUTUBE VIDEO
-- REFERENCES
+CS230 Group 5
+
+Julio Filipe
+Kris Gonzales
+Musa Khudabakhsh
+
+AuthenticVision
